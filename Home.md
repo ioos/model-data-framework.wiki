@@ -1,11 +1,13 @@
-Welcome to the model-data-framework wiki
+# The IOOS Model Data Framework
 
-The purpose of this wiki is to explain how to set up the IOOS model data framework locally, to serve a regional association, a modeling research group, or any community that wants to serve standardized model output. 
+## Background
 
-We recommend using Docker to install the components of the IOOS model data framework.   It will not only make installation easier, but will make updates easier in the future, and will help ensure consistency installations. 
+The IOOS model data framework provides standardized search, access and use of model data.  The framework consists of standardized metadata and data services, which could be delivered with a number of different software components, but here we describe one collection of components that work: THREDDS Data Server, pycsw, sci-wms and Anaconda Python Distribution. 
 
-* Install Docker: https://docs.docker.com/engine/installation/ 
-* Install the THREDDS Data Server: https://github.com/ioos/model-data-framework/wiki/THREDDS-Data-Server
-* Install pycsw: https://github.com/ioos/model-data-framework/wiki/pycsw
-* Install sci-wms: https://github.com/ioos/model-data-framework/wiki/pycsw
-* Install the Anaconda Python Distribution: https://github.com/ioos/model-data-framework/wiki/anaconda
+## Installation and Configuration
+
+* Docker: https://docs.docker.com/engine/installation/ 
+* THREDDS Data Server: https://github.com/ioos/model-data-framework/wiki/THREDDS-Data-Server
+* pycsw: https://github.com/ioos/model-data-framework/wiki/pycsw
+* sci-wms: https://github.com/ioos/model-data-framework/wiki/pycsw
+* Anaconda Python Distribution: https://github.com/ioos/model-data-framework/wiki/anaconda
