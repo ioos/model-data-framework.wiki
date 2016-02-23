@@ -1,4 +1,6 @@
-Welcome to the model-data-framework wiki!
+Welcome to the model-data-framework wiki
+
+The purpose of this wiki is to explain how to set up the IOOS model data framework locally, to serve a regional association, a modeling research group, or any community that wants to serve standardized model output. 
 
 We recommend using Docker to install the components of the IOOS model data framework.   It will not only make installation easier, but will make updates easier in the future, and will help ensure consistency installations. 
 
