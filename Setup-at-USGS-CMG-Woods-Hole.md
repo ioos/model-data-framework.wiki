@@ -1,1 +1,1 @@
-We first installed the THREDDS Data Server, sci-wms, pycsw, as described [here](https://github.com/ioos/model-data-framework/wiki)
+We first installed the THREDDS Data Server, sci-wms, pycsw, and the Anaconda Python Distribution with the IOOS environment, as described [here](https://github.com/ioos/model-data-framework/wiki)
