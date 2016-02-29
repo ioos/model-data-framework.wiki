@@ -1,0 +1,1 @@
+We first installed the THREDDS Data Server, sci-wms, pycsw, as described [here](https://github.com/ioos/model-data-framework/wiki)
