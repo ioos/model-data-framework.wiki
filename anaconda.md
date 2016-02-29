@@ -1,1 +1,1 @@
-* Install the Anaconda Python Distribution: https://www.continuum.io/downloads
+* Install the Anaconda Python Distribution and the IOOS environment: https://github.com/ioos/conda-recipes/wiki/Setting-up-the-IOOS-Python-environment
