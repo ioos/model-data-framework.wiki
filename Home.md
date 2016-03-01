@@ -20,4 +20,4 @@ Data providers should install this collection of free software packages that wil
 
 * Python users: Install the Anaconda Python Distribution following the instructions at https://github.com/ioos/model-data-framework/wiki/anaconda, then explore the IPython/Jupyter notebooks at http://ioos.github.io/system-test/
 
-* R users: Although we don't know of any tools yet that take advantage of the Common Data Model, we suggest that R users access OPeNDAP using the "r-ncdf4" package.  For an example of how to access OPeNDAP data, see https://github.com/jsignell/intro-to-netcdf/blob/master/Intro%20to%20R.ipynb
+* R users: Although we don't know of any tools yet that take advantage of the Common Data Model, we suggest that R users access OPeNDAP using the "ncdf4" package.  For an example of how to access OPeNDAP data, see https://github.com/jsignell/intro-to-netcdf/blob/master/Intro%20to%20R.ipynb
