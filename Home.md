@@ -4,9 +4,9 @@
 
 The IOOS model data framework provides standardized search, access and use of model data.  The framework consists of standardized metadata and data services, which could be delivered with a number of different software components, but here we describe one collection of components that work: THREDDS Data Server, pycsw, sci-wms and Anaconda Python Distribution. 
 
-## Model Data Providers
+## Modeling Group System Adminstrators
 
-Data providers should install this collection of free software packages that will provide standardized data, image and catalog services used by the tools described in the section below.
+System administrators should install this collection of free software packages that will provide standardized data, image and catalog services used by the tools described in the section below.
 
 * Docker: https://docs.docker.com/engine/installation/ 
 * THREDDS Data Server: https://github.com/ioos/model-data-framework/wiki/THREDDS-Data-Server
@@ -14,12 +14,12 @@ Data providers should install this collection of free software packages that wil
 * sci-wms: https://github.com/ioos/model-data-framework/wiki/pycsw
 * Anaconda Python Distribution: https://github.com/ioos/model-data-framework/wiki/anaconda
 
-### THREDDS Data Server (TDS) catalog configuration
+THREDDS Data Server (TDS) catalog configuration:
 
 * Make sure the `ncISO` service is enabled in the `threddsConfig.xml` file. 
 * Create a `datasetScan` catalog that will serve files located below a specified directory (e.g. `/data`) following the instructions here: http://gis.stackexchange.com/questions/70919/setting-up-thredds-catalogs-for-ocean-model-data
 
-### pycsw catalog configuration
+Pycsw catalog configuration:
 
 Run a script at specified intervals (e.g. hourly) using cron to
 * flush the pycsw database of records
@@ -53,6 +53,12 @@ source activate pycsw
 python /opt/pycsw/bin/pycsw-admin.py -c load_records -f $PYCSW_CONFIG -p $WAF_TOPDIR -r
 ```
 The ISO metadata is harvested using two scripts in our case.  One script `get_daily_iso.py` harvests from forecast model catalogs, and the other script `get_ncml_daily_iso.py` harvests only NcML files that start with `00_dir*`.   These scripts may be found here: https://github.com/USGS-CMG/usgs-cmg-portal/tree/master/catalog_harvest
+
+## Modelers
+
+Modelers who want to contribute to the portal follow the procedure here: https://github.com/USGS-CMG/usgs-cmg-portal/wiki/Procedure-to-contribute-model-output-to-the-portal
+
+
 
 ## Model Data Users
 
