@@ -12,7 +12,7 @@ System administrators should install this collection of free software packages t
 * THREDDS Data Server: https://github.com/ioos/model-data-framework/wiki/THREDDS-Data-Server
 * pycsw: https://github.com/ioos/model-data-framework/wiki/pycsw
 * sci-wms: https://github.com/ioos/model-data-framework/wiki/pycsw
-* Anaconda Python Distribution: https://github.com/ioos/model-data-framework/wiki/anaconda
+* Anaconda Python Distribution: https://github.com/ioos/notebooks_demos/wiki/Installing-Conda-Python-with-the-IOOS-environment
 
 THREDDS Data Server (TDS) catalog configuration:
 
